@@ -60,7 +60,14 @@ ORDER BY amount DESC;
 
 -- Sort deliveries by date
 SELECT * FROM deliveries
-ORDER BY delivery_date ASC;
+ORDER BY delivery_date ASC;ASSROOM
+ASSIGNMENTS
+ACTIVITÉS DE CLASSE
+ABSENCES
+CURSUS
+COMMITMENT
+SETTINGS
+
 
 -- Display the top 5 highest amounts
 SELECT * FROM deliveries
